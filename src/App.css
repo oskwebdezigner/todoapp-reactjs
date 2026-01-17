@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container{
+  max-width:1240px;
+  margin:auto;
+  width:100%;
+}
+.todo-form{
+  margin-top:35px;
+  margin-bottom:55px;
+}
+.todo-list{
+  border:1px solid #cdcdcd;
+  border-radius: 16px;
+  overflow: hidden;
+  padding:20px;
+}
+input, button{
+  box-shadow:0 0 0 !important
+}
+.no-data{
+  border:1px dashed #cdcdcd;
+  padding:35px;
+ 
+}
+.no-data h4{
+  text-align:center; 
+}
+.forms{
+    width: 100%;
+    padding: 0 15px;
+    display: flex;
+    justify-content: center;
+    margin-top:35px;
+}
+.forms h2{
+  color:#fff;
+  text-align:center;
+  margin-bottom:35px;
+}
+.signup-form{
+    width:45%;
+    background-color: #00579D;
+    padding:15px 25px;
+    border-radius: 20px;
+}
+.login-form{
+    width:45%;
+    background-color: #00579D;
+    padding:15px 25px;
+    border-radius: 20px;
+}
+.single-field{
+  margin-bottom:20px;
+}
+
+.btnWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.auth-links{}
+.auth-links a{
+  color:#c4a420;
+  text-decoration: none;
+  font-weight:bold;
+}
+.auth-links a:first-child{
+  margin-right:15px;
+}
+@media screen and (max-width:767px){
+    .signup-form, .login-form{
+        width: calc(100% - 30px);
+        margin:0 auto 35px auto;
+        
+    }
+}

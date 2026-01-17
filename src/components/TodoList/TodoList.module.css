@@ -1,0 +1,27 @@
+.singleItem{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 25px;
+    margin-bottom:20px;
+
+}
+.singleItem:last-child{
+    margin-bottom:0;
+}
+.singleItem h4{
+    flex:1 1 auto;
+    margin-bottom:0;
+    margin-left:15px;
+    text-transform: capitalize;
+}
+.singleItem span{
+    font-size:20px;
+}
+.singleItem button{
+    border:0 none;
+    margin-right:15px;
+}
+.singleItem button:last-child{
+    margin-right:0;
+}
